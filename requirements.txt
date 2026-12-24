@@ -1,0 +1,10 @@
+# Run on Google Colab with Python 3.13.18; torch 2.14.1 (CUDA 13.0)
+git+https://github.com/THU-MIG/yolov10.git@v1.1
+torch==2.14.1
+numpy
+pandas
+matplotlib
+pillow
+pyyaml
+tqdm
+pycocotools
