@@ -40,7 +40,7 @@ The paper reports 38.5% AP on clean images.
  
 ## How to run
  
-1. `yolov10n_coco_robustness.ipynb` (T4 GPU): downloads data and weights, creates the degraded images and runs detection.
+1. `01_yolov10n_coco_robustness.ipynb` (T4 GPU): downloads data and weights, creates the degraded images and runs detection.
 2. `02_results.ipynb` (CPU is enough): builds the table and figures from the metrics and predictions saved on Google Drive.
  
 In our run, notebook 1 stopped during the last evaluation stage, so the final table and figures were produced with notebook 2. Predictions files are not included in this repository because of their size.
