@@ -1,0 +1,8 @@
+{
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "ultralytics": "8.1.34",
+    "gpu": "Tesla T4",
+    "weights_sha256": "61b91ffc99b284792dca49bf40216945833cc2a515e1a742954e6e9327cfc19e"
+}

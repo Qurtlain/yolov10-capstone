@@ -1,0 +1,14 @@
+{
+    "model": "YOLOv10-N",
+    "dataset": "COCO 2017 validation",
+    "images": 5000,
+    "image_size": 640,
+    "batch_size": 8,
+    "paper_AP": 38.5,
+    "blur_radius": 2.0,
+    "noise_std": 25,
+    "brightness_factor": 0.6,
+    "seed": 42,
+    "noise_seed_rule": "seed + sorted image index",
+    "degraded_format": "PNG (lossless)"
+}
