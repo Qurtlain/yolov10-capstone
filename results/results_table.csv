@@ -1,0 +1,5 @@
+condition	AP	AP50	AP75	AP_small	AP_medium	AP_large	AP_drop_points
+clean	38.52	53.82	41.79	19	42.33	54.72	0
+gaussian_blur	29.57	42.35	31.79	10.39	32.07	48.38	8.95
+gaussian_noise	26.08	38.16	27.92	11.07	28.31	37.62	12.44
+reduced_brightness	38.31	53.41	41.58	18.57	42.03	54.08	0.21
