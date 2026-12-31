@@ -23,7 +23,7 @@ Official implementation: https://github.com/THU-MIG/yolov10
 - YOLOv10
 - MS COCO 2017
 
-# YOLOv10-N on COCO: reproduction and robustness to image degradation
+## YOLOv10-N on COCO: reproduction and robustness to image degradation
  
 Reproduces one result from Wang et al., *YOLOv10: Real-Time End-to-End Object Detection* (NeurIPS 2024), and tests the pretrained YOLOv10-N on degraded versions of COCO val2017 (5,000 images, 640 px). No retraining.
  
